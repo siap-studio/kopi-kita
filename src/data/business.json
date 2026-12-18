@@ -1,0 +1,12 @@
+{
+  "name": "Kopi Kita",
+  "tagline": "Neighbourhood kopi & kuih, ready when you are",
+  "address": "12, Jalan Demo 3, Taman Contoh, 43000 Kajang, Selangor",
+  "whatsapp": "+60 12-345 6789",
+  "hours": "Daily 7:30 AM to 10:00 PM. Closed on the first day of Hari Raya Aidilfitri.",
+  "currency": "RM",
+  "deliveryFee": 4,
+  "freeDeliveryMin": 40,
+  "deliveryRadiusKm": 5,
+  "prepMinutes": 15
+}
