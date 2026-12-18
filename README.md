@@ -2,6 +2,8 @@
 
 A portfolio demo built with **React Native + Expo (SDK 58, Expo Router, TypeScript)**. Kopi Kita is a fictional Malaysian kopitiam. Customers browse the menu, order for pickup or delivery, track their order, and ask a bilingual (English / Bahasa Melayu) assistant about hours, delivery, payment, halal status and prices.
 
+**[Try the live web demo →](https://siap-studio.github.io/kopi-kita/)** No install, runs in your browser. The assistant works offline from the FAQ, so no API key is needed.
+
 | Menu | Bag | Checkout | Order tracking | Ask Kiah |
 |---|---|---|---|---|
 | ![](docs/screens/1-menu.png) | ![](docs/screens/3-bag.png) | ![](docs/screens/4b-checkout.png) | ![](docs/screens/5-order-tracking.png) | ![](docs/screens/7-assistant-chat.png) |
@@ -52,6 +54,14 @@ src/lib/store.tsx   Cart and orders state, persisted with AsyncStorage
 src/data/           business.json, menu.json, faq.json
 server/             Zero-dependency AI proxy (Node 18+)
 tests/              Chatbot tests (node:test via tsx)
+```
+
+## Web demo
+
+The live demo is a static Expo web export, deployed to GitHub Pages by `.github/workflows/deploy-web.yml` on every push to `main`. The base path is set by `experiments.baseUrl` in `app.json`. To build it yourself:
+
+```bash
+npx expo export --platform web --output-dir dist
 ```
 
 ## Build for stores
